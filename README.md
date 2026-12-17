@@ -2,6 +2,8 @@
 
 CSCI 2470 final project, Brown University. We study whether generated images help a classifier more than repeated real images at the same per-class quotas, and whether training dynamics can help select synthetic training images.
 
+CODE LINK: https://github.com/22856226/cs2470-final-project
+
 ## Datasets
 
 | Dataset | Task | Train | Validation | Test | Role |
