@@ -1,0 +1,58 @@
+{
+  "domains": [
+    "pathmnist_lt100",
+    "dermamnist_c"
+  ],
+  "arms": [
+    "ordinary_random",
+    "drop_hard",
+    "i1_0.8",
+    "head_0.9",
+    "coverage_0.4",
+    "targeted_g3"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "comparison_scope": "Whole recipes versus the same ordinary random-pool control at the same class quotas. These contrasts do not isolate cross-class origin, coverage targeting or selective replay.",
+  "baseline": "ordinary_random",
+  "target_per_class": 500,
+  "train_counts": {
+    "pathmnist_lt100": [
+      5000,
+      2811,
+      1581,
+      889,
+      500,
+      281,
+      158,
+      88,
+      50
+    ],
+    "dermamnist_c": [
+      273,
+      448,
+      944,
+      102,
+      1021,
+      5309,
+      118
+    ]
+  },
+  "primary": "mean(balanced_acc, mean(f1 of three least frequent training classes))",
+  "design": "one pool per domain and arm shared over three independently trained classifier seeds",
+  "evaluation": "existing official cohorts, all arms scored, no selection on these scores",
+  "recipe": {
+    "steps": 6000,
+    "batch_size": 256,
+    "lr": 0.1,
+    "weight_decay": 0.0005,
+    "warmup": 200,
+    "mode": "plain",
+    "syn_weight": 1.0,
+    "colour": false,
+    "seed": 0
+  }
+}

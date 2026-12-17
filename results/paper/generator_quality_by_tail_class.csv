@@ -1,0 +1,7 @@
+generator_training,class_id,tissue,real_training_images,reference_classifier_agreement,held_out_coverage
+first_generation,6,normal colon mucosa,158,0.937,0.6296666860580444
+first_generation,7,cancer-associated stroma,88,0.695,0.8046666383743286
+first_generation,8,colorectal adenocarcinoma epithelium,50,0.9255,0.7110000252723694
+second_generation_filtered_feedback,6,normal colon mucosa,158,0.9675,0.5916666388511658
+second_generation_filtered_feedback,7,cancer-associated stroma,88,0.8255,0.7383333444595337
+second_generation_filtered_feedback,8,colorectal adenocarcinoma epithelium,50,0.968,0.6306666731834412

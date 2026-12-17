@@ -1,0 +1,13 @@
+method,control,starting_noise_strength,parent_generator_seed,classifier_seed,composite_score_difference
+coverage_gap_anchor,random_same_class_anchor,0.4,0,0,0.02742114291971509
+coverage_gap_anchor,random_same_class_anchor,0.4,0,1,0.004890803113736242
+coverage_gap_anchor,random_same_class_anchor,0.4,0,2,-0.015201739322877161
+coverage_gap_anchor,random_same_class_anchor,0.4,1,0,-0.004983571509347362
+coverage_gap_anchor,random_same_class_anchor,0.4,1,1,0.0031598038746671886
+coverage_gap_anchor,random_same_class_anchor,0.4,1,2,0.0055671148624798494
+higher_count_class_anchor,same_class_anchor,0.9,0,0,0.012289152311659945
+higher_count_class_anchor,same_class_anchor,0.9,0,1,0.012870474290723521
+higher_count_class_anchor,same_class_anchor,0.9,0,2,0.015120205049211188
+higher_count_class_anchor,same_class_anchor,0.9,1,0,-0.0006291802828449766
+higher_count_class_anchor,same_class_anchor,0.9,1,1,0.0333254989041043
+higher_count_class_anchor,same_class_anchor,0.9,1,2,-0.02046815993052964

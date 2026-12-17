@@ -1,0 +1,130 @@
+{
+  "source_domain": "pathmnist_lt100",
+  "development_seeds": [
+    0,
+    1,
+    2
+  ],
+  "lock_seeds": [
+    11,
+    12,
+    13
+  ],
+  "final_seeds": [
+    41,
+    42,
+    43
+  ],
+  "shortlist": [
+    "real_plain",
+    "real_la",
+    "copy_topup2",
+    "ordinary_random",
+    "i2"
+  ],
+  "controls": [
+    "real_plain",
+    "real_la",
+    "copy_topup2",
+    "ordinary_random"
+  ],
+  "controls_by_winner": {},
+  "arms": {
+    "real_plain": {
+      "kind": "real",
+      "mode": "plain"
+    },
+    "real_la": {
+      "kind": "real",
+      "mode": "logit_adjust"
+    },
+    "copy_topup2": {
+      "kind": "copy",
+      "mode": "plain",
+      "quotas": "topup2"
+    },
+    "ordinary_random": {
+      "kind": "pool",
+      "mode": "plain"
+    },
+    "i2": {
+      "kind": "pool",
+      "mode": "plain"
+    }
+  },
+  "nomination_files": [
+    "configs/dec6_nominations/path_i2.json"
+  ],
+  "domains": {
+    "pathmnist_lt100": {
+      "data": "data/pathmnist_lt100.npz",
+      "final_generators": [
+        "g0",
+        "g1",
+        "g2"
+      ],
+      "pools": {
+        "g0": {
+          "ordinary_random": {
+            "pool": "runs/research_dec6/dynamics/path_r1/candidates.npz",
+            "selection": "runs/research_dec6/dynamics/path_r1/sel_s{pair}_random.npz",
+            "quotas": "topup2"
+          },
+          "i2": {
+            "pool": "runs/research_dec6/dynamics/path_r1/candidates.npz",
+            "selection": "runs/research_dec6/dynamics/path_r1/sel_s{pair}_drop_hard.npz",
+            "quotas": "topup2"
+          }
+        },
+        "g1": {
+          "ordinary_random": {
+            "pool": "runs/research_dec6/dynamics/path_seed1/candidates.npz",
+            "selection": "runs/research_dec6/dynamics/path_seed1/sel_s{pair}_random.npz",
+            "quotas": "topup2"
+          },
+          "i2": {
+            "pool": "runs/research_dec6/dynamics/path_seed1/candidates.npz",
+            "selection": "runs/research_dec6/dynamics/path_seed1/sel_s{pair}_drop_hard.npz",
+            "quotas": "topup2"
+          }
+        },
+        "g2": {
+          "ordinary_random": {
+            "pool": "runs/research_dec6/unified_final/transfer_inputs/pathmnist_lt100/g2/ordinary/candidates.npz",
+            "selection": "runs/research_dec6/unified_final/transfer_inputs/pathmnist_lt100/g2/ordinary/sel_s{pair}_random.npz",
+            "quotas": "topup2"
+          },
+          "i2": {
+            "pool": "runs/research_dec6/unified_final/transfer_inputs/pathmnist_lt100/g2/ordinary/candidates.npz",
+            "selection": "runs/research_dec6/unified_final/transfer_inputs/pathmnist_lt100/g2/ordinary/sel_s{pair}_drop_hard.npz",
+            "quotas": "topup2"
+          }
+        }
+      },
+      "lock_generators": [
+        "g0",
+        "g1"
+      ]
+    },
+    "dermamnist_c": {
+      "data": "data/dermamnist_c.npz",
+      "final_generators": [
+        "g0"
+      ],
+      "pools": {
+        "g0": {
+          "ordinary_random": {
+            "pool": "runs/research_dec6/unified_final/transfer_inputs/dermamnist_c/g0/ordinary/candidates.npz",
+            "selection": "runs/research_dec6/unified_final/transfer_inputs/dermamnist_c/g0/ordinary/sel_s{pair}_random.npz",
+            "quotas": "topup2"
+          },
+          "i2": {
+            "pool": "runs/research_dec6/unified_final/transfer_inputs/dermamnist_c/g0/ordinary/candidates.npz",
+            "selection": "runs/research_dec6/unified_final/transfer_inputs/dermamnist_c/g0/ordinary/sel_s{pair}_drop_hard.npz",
+            "quotas": "topup2"
+          }
+        }
+      }
+    }
+  }
+}

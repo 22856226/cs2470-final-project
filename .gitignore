@@ -1,0 +1,13 @@
+.venv/
+data/
+runs/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.npz
+*.pt
+*.pth
+*.pem
+*.key
